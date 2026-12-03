@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Use HTML data attributes and Element.dataset to display item details."
+    />
+    <title>W05 Datasets | Sleep Outside</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/datasets.js"></script>
+  </head>
+  <body>
+    <header class="site-header divider">
+      <div class="logo">
+        <img src="./images/noun_Tent_2517.svg" alt="" />
+        <a href="./index.html">Sleep<span class="highlight">Outside</span></a>
+      </div>
+      <nav class="learning-activity-nav" aria-label="Week 05 activities">
+        <a href="./functions.html">Functions</a>
+        <a href="./datasets.html" aria-current="page">Datasets</a>
+        <a href="./index.html">Store home</a>
+      </nav>
+    </header>
+
+    <main class="learning-page divider">
+      <header class="learning-intro">
+        <p class="learning-eyebrow">W05 Learning Activity</p>
+        <h1>Working with datasets</h1>
+        <p>
+          Each list item stores descriptive values in its <code>data-*</code>
+          attributes. Select an item to read those values through
+          <code>element.dataset</code>.
+        </p>
+      </header>
+
+      <section aria-labelledby="items-title">
+        <h2 id="items-title">Choose an item</h2>
+        <ul class="dataset-list" id="items">
+          <li data-name="banana" data-category="fruit" data-color="yellow">
+            <button class="dataset-item" type="button">Banana</button>
+          </li>
+          <li data-name="carrot" data-category="vegetable" data-color="orange">
+            <button class="dataset-item" type="button">Carrot</button>
+          </li>
+          <li data-name="blueberry" data-category="fruit" data-color="blue">
+            <button class="dataset-item" type="button">Blueberry</button>
+          </li>
+        </ul>
+
+        <section
+          class="dataset-details"
+          id="item-details"
+          aria-labelledby="item-details-title"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <h2 id="item-details-title">Item details</h2>
+          <p>Select an item to display its name, category, and color.</p>
+        </section>
+      </section>
+
+      <section class="dataset-notes" aria-labelledby="dataset-notes-title">
+        <h2 id="dataset-notes-title">Using data attributes thoughtfully</h2>
+        <p>
+          Data attributes keep small pieces of interface metadata beside the
+          element that uses them. They are useful for behavior and styling, but
+          they are not a secure place for secrets or trusted business data.
+          Validate values before using them, and use text content rather than
+          HTML insertion when displaying data.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2025 SleepOutside | WDD 330 | BYU-Idaho</span>
+      <a href="./functions.html">Return to the functions activity</a>
+    </footer>
+  </body>
+</html>

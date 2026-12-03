@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive examples of closures, IIFEs, recursion, and callbacks."
+    />
+    <title>W05 Functions | Sleep Outside</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/week05-functions.js"></script>
+  </head>
+  <body>
+    <header class="site-header divider">
+      <div class="logo">
+        <img src="./images/noun_Tent_2517.svg" alt="" />
+        <a href="./index.html">Sleep<span class="highlight">Outside</span></a>
+      </div>
+      <nav class="learning-activity-nav" aria-label="Week 05 activities">
+        <a href="./functions.html" aria-current="page">Functions</a>
+        <a href="./datasets.html">Datasets</a>
+        <a href="./index.html">Store home</a>
+      </nav>
+    </header>
+
+    <main class="learning-page divider">
+      <header class="learning-intro">
+        <p class="learning-eyebrow">W05 Learning Activity</p>
+        <h1>Advanced Function Concepts</h1>
+        <p>
+          Try each example to see how closures preserve private state, IIFEs
+          create a scope immediately, recursion breaks a problem into smaller
+          calls, and callbacks let another function decide what happens next.
+        </p>
+      </header>
+
+      <div class="concept-grid">
+        <section class="concept-card" aria-labelledby="closure-title">
+          <h2 id="closure-title">Closure counter</h2>
+          <p>
+            This counter keeps its value in a function scope that remains
+            available after the counter factory returns.
+          </p>
+          <output class="concept-output" id="closure-value" aria-live="polite">0</output>
+          <div class="concept-controls">
+            <button type="button" id="closure-increment">Increment</button>
+            <button type="button" id="closure-reset">Reset</button>
+          </div>
+        </section>
+
+        <section class="concept-card" aria-labelledby="iife-title">
+          <h2 id="iife-title">Immediately invoked functions</h2>
+          <p>
+            Both counters are created by functions that run as soon as they
+            are defined. Their count variables stay private.
+          </p>
+          <div class="iife-counter">
+            <span>Function IIFE</span>
+            <output id="function-iife-value" aria-live="polite">0</output>
+            <button type="button" id="function-iife-increment">Increment</button>
+          </div>
+          <div class="iife-counter">
+            <span>Arrow IIFE</span>
+            <output id="arrow-iife-value" aria-live="polite">0</output>
+            <button type="button" id="arrow-iife-increment">Increment</button>
+          </div>
+        </section>
+
+        <section class="concept-card" aria-labelledby="recursion-title">
+          <h2 id="recursion-title">Recursion: factorial</h2>
+          <p>
+            Enter a whole number from 0 to 12. Each call reduces the number
+            until it reaches the base case.
+          </p>
+          <label for="factorial-input">Number</label>
+          <div class="concept-controls">
+            <input id="factorial-input" type="number" min="0" max="12" step="1" value="5" required />
+            <button type="button" id="factorial-run">Calculate</button>
+          </div>
+          <output class="concept-output" id="factorial-result" aria-live="polite">
+            5! = 120
+          </output>
+        </section>
+
+        <section class="concept-card" aria-labelledby="callback-title">
+          <h2 id="callback-title">Callback</h2>
+          <p>
+            Pass a function to another function; it will be called after a
+            short delay.
+          </p>
+          <div class="concept-controls">
+            <button type="button" id="callback-run">Run callback</button>
+            <output id="callback-result" aria-live="polite">Ready</output>
+          </div>
+        </section>
+
+        <section class="concept-card concept-card--wide" aria-labelledby="async-title">
+          <h2 id="async-title">Async arrow IIFE</h2>
+          <p>
+            This async IIFE fetches a few sample posts as soon as the module
+            loads and reports either the result or a visible error.
+          </p>
+          <p id="async-iife-status" role="status" aria-live="polite">Loading examples…</p>
+          <ul id="async-iife-posts" class="sample-posts"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2025 SleepOutside | WDD 330 | BYU-Idaho</span>
+      <a href="./datasets.html">Continue to the dataset activity</a>
+    </footer>
+  </body>
+</html>
