@@ -28,6 +28,8 @@ export default defineConfig({
         countdown: resolve(__dirname, 'src/countdown.html'),
         product: resolve(__dirname, 'src/product_pages/index.html'),
         productListing: resolve(__dirname, 'src/product_listing/index.html'),
+        functions: resolve(__dirname, 'src/functions.html'),
+        datasets: resolve(__dirname, 'src/datasets.html'),
       },
     },
   },
